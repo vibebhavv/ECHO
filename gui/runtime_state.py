@@ -1,8 +1,3 @@
-"""Shared GUI selection state (target + Configuration-page draft).
-
-Pure Python so it can be tested without Tk. Mock remains the default target.
-"""
-
 from __future__ import annotations
 
 from config import OLLAMA_BASE_URL, OLLAMA_DEFAULT_MODEL, OLLAMA_DEFAULT_SEED
