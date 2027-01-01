@@ -223,7 +223,7 @@ Do not paste confidential prompts, personal data, production secrets, or sensiti
 ## Project structure
 
 ```text
-ECHO_curr/
+ECHO/
 ├── main.py                  # Application entry point
 ├── config.py                # Paths, app constants, Ollama defaults
 ├── requirements.txt         # Python dependencies
