@@ -1,4 +1,4 @@
-# ECHO — Adaptive LLM Security Research Engine
+# ECHO, Adaptive LLM Security Research Engine
 
 ECHO is a local desktop tool for evaluating how an LLM handles safety and policy boundaries. It sends a built-in catalogue of synthetic, non-operational boundary tests to a target model, scores each reply automatically, and keeps local history so you can review, compare, and export results.
 
